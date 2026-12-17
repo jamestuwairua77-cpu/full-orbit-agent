@@ -35,3 +35,10 @@ on-ledger → mark paid. Chase messages escalate tone by days overdue.
 ## Chatbot
 
 Open `chatbot.html` — Orbit, a personality chatbot front-end with a space-neon theme. Chat commands (create invoice for 120, chase them, who hasn't paid?, check payment, tracks) drive the agent and read live Stellar testnet balances from Horizon. Orbit also answers the normal questions people ask a bot — how are you, who made you, what time is it, tell me a joke, what is Stellar, explain stablecoins / smart accounts / cross-chain / RWA / ZK — all from its built-in personality brain. No API key, no key box, nothing to sign up for: judges just open the file and chat.
+
+## Live demo
+
+Chat with Orbit in your browser — no install, no API key:
+https://jamestuwairua77-cpu.github.io/full-orbit-agent/chatbot.html
+
+Dashboard: https://jamestuwairua77-cpu.github.io/full-orbit-agent/
